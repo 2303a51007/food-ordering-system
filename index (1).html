@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Food Delivery App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Food Delivery App</h1>
+
+        <div class="order-form">
+            <h2>Place an Order</h2>
+            <input type="text" id="customerName" placeholder="Customer Name" />
+            <input type="text" id="items" placeholder="Items (comma-separated)" />
+            <select id="deliveryType">
+                <option value="standard">Standard Delivery</option>
+                <option value="express">Express Delivery</option>
+                <option value="free">Free Delivery Coupon</option>
+            </select>
+            <button id="placeOrderBtn">Place Order</button>
+            <button id="trackOrderBtn">Track Order</button>
+            <button id="cancelOrderBtn">Cancel Order</button>
+        </div>
+
+        <div class="info">
+            <h3>Delivery Fee:</h3>
+            <div id="fee">---</div>
+
+            <h3>Notifications:</h3>
+            <div id="notifications"></div>
+
+            <h3>Command Logs:</h3>
+            <div id="logs"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

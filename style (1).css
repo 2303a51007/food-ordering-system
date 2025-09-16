@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 400px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+h1, h2, h3 {
+    text-align: center;
+}
+
+.order-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.order-form input, .order-form select {
+    padding: 8px;
+    font-size: 16px;
+}
+
+.order-form button {
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.info {
+    margin-top: 20px;
+}
+
+#notifications, #logs {
+    background-color: #eee;
+    padding: 10px;
+    max-height: 150px;
+    overflow-y: auto;
+    border-radius: 5px;
+}
